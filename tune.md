@@ -13,3 +13,6 @@ Let's suppose we are working with MANGO
   - put the mapping rules in that file
   - store it in WEB-INF/mapping_resources/profiles
 - run a query on that table
+  - `QUERY=SELECT TOP 1 * FROM schema.table` 
+  - `FORMAT=application/mango`
+- enjoy the annotated VOTable
