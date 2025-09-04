@@ -52,4 +52,6 @@ mango:EpochPosition.errors.properMotion/mango:error.PErrorEllipse.majorAxis
 ```
 The column maps the `majorAxis`  field of the error on the `properMotion` component of the `EpochPosition` quantity if the model `mango` and the `properMotion` error is of type `mango:error.PErrorEllipse`
 
+The current implementation does not support more than one sub-component level (enough for MANGO).
+
 
